@@ -1,0 +1,9 @@
+{"timestamp":"2026-08-10T18:58:45.653Z","status":400,"error":"Bad Request","path":"/carros"}--_curl_--
+> "marca": "Ford"
+> "modelo": "Mustang Cobra"
+--_curl_--
+> "ano": 1980
+--_curl_--
+> "placa": "JBC4D92"
+> "status": "DISPONIVEL"
+> 
